@@ -114,12 +114,8 @@ https://www.bilibili.com/video/BV15e411u7wQ?share_source=copy_web&vd_source=84d5
 
 
 ### 技术交流与商务支持
-<img width="261" height="424" alt="0b3c772279ce09b82231b8bae7812a24" src="https://github.com/user-attachments/assets/a2269902-2566-416f-a7fa-59457f53081c" />
 
-
-
-
-
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
 
 
 
@@ -150,7 +146,7 @@ https://www.bilibili.com/video/BV15e411u7wQ?share_source=copy_web&vd_source=84d5
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
 
-![谭京](https://github.com/user-attachments/assets/f56b34ab-305e-4324-a6be-c6b0446a3d77)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/314ac566-5a9a-4966-affd-b0583ca71e4a" />
 
 
 
